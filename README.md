@@ -6,10 +6,6 @@ A tiny, zero dependency, system-agnostic router for Clojure, ClojureScript, Baba
 
 [![Clojars Project](https://img.shields.io/clojars/v/org.clojars.askonomm/ruuter.svg)](https://clojars.org/org.clojars.askonomm/ruuter)
 
-## Articles
-
-- [Routing with Ruuter in a Reagent / Re-frame project](https://nmm.ee/routing-with-ruuter-in-a-reagent-re-frame-project)
-
 ## Usage
 
 ### Setting up
