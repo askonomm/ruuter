@@ -4,9 +4,9 @@ Each benchmark: 2s warmup, 5s measurement window.
 
 ## Environment
 
-- **OS**: Mac OS X aarch64
-- **JVM**: Java 25.0.2, Clojure 1.10.3
-- **ClojureScript**: 1.10.879, Node.js v24.11.1
+- **Machine**: Macbook Pro (M4 Max 48GB)
+- **JVM**: Java 25.0.2, Clojure 1.12.4
+- **ClojureScript**: 1.12.134, Node.js v24.11.1
 - **Babashka**: 1.12.212
 - **Jank**: built from source (latest main, ~Feb 2026)
 
