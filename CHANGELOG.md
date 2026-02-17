@@ -2,7 +2,7 @@
 
 ## 2.1.0
 
-- **Jank support**: Ruuter now runs on [Jank](https://jank-lang.org) (built from source, latest main).
+- **Jank support**: Ruuter now runs on [Jank](https://jank-lang.org).
 - **Jank benchmarks**: Benchmarks run on Jank using C++ interop (`std::chrono::high_resolution_clock`) for nanosecond timing via `cpp/raw`, since `System/nanoTime` is not available.
 - **Example project**: Added `examples/jank-test-project/` with a standalone Jank example.
 - **Jank test runner**: Added `jank_test.sh` and `jank_test_runner.jank` for running the test suite on Jank.
