@@ -9,7 +9,7 @@ Add Ruuter as a git dependency in your `deps.edn`:
 ```clojure
 {:deps {askonomm/ruuter {:git/url "https://git.nmm.ee/asko/ruuter.git"
                          :git/tag "v2.0.0"
-                         :git/sha "7e5a4ff"}}}
+                         :git/sha "b34f368"}}}
 ```
 
 ## Usage
@@ -93,7 +93,7 @@ You can also use Ruuter with [Babashka](https://github.com/babashka/babashka), b
 
 (deps/add-deps '{:deps {askonomm/ruuter {:git/url "https://git.nmm.ee/asko/ruuter.git"
                                          :git/tag "v2.0.0"
-                                         :git/sha "7e5a4ff"}}})
+                                         :git/sha "b34f368"}}})
 
 (require '[org.httpkit.server :as http]
          '[babashka.deps :as deps]
