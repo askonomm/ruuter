@@ -1,6 +1,5 @@
 (ns ruuter.core
-  (:require
-   [clojure.string :as string])
+  (:require [clojure.string :as string])
   #?(:clj (:gen-class)))
 
 (defn deep-merge
