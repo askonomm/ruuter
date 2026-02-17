@@ -191,10 +191,6 @@ Each benchmark: 2s warmup, 5s measurement window.
 
 ### v2.1.0
 
-Jank is currently in alpha with an interpreted runtime (no JIT). Uses
-`clojure.string` directly (same as JVM/BB). Requires building Jank from source;
-the 0.1 Homebrew release has a `clojure.string` codegen bug fixed on main.
-
 | Scenario | Ops/sec | ns/op |
 |---|---:|---:|
 | Small (5) — literal first | 91,466 | 10,932 |
@@ -235,9 +231,6 @@ the 0.1 Homebrew release has a `clojure.string` codegen bug fixed on main.
 ### Jank (built from source, latest main)
 - Peak throughput: ~95K ops/sec (literal match / miss)
 - Performance is roughly 8–10x slower than Babashka, expected for an alpha interpreted runtime
-- ~1.5x faster than 0.1 Homebrew release, likely due to bug fixes and optimizations on main
-- The trie structure still provides O(path-depth) matching; throughput will improve as Jank matures and adds JIT compilation
-- Uses `clojure.string` directly — no C++ interop needed for core routing
 
 ### Key insight
 
