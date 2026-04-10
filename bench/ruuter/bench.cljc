@@ -7,7 +7,7 @@
 #?(:jank
    (cpp/raw "#include <chrono>
 
-int64_t now_ns()
+int64_t ruuter_bench_clock_now_ns_cpp()
 {
   return std::chrono::duration_cast<std::chrono::nanoseconds>(
     std::chrono::high_resolution_clock::now().time_since_epoch()
@@ -19,7 +19,7 @@ int64_t now_ns()
   "Returns the current time in nanoseconds."
   []
   #?(:cljs (* (.now js/performance) 1e6)
-     :jank (cpp/now_ns)
+     :jank (cpp/ruuter_bench_clock_now_ns_cpp)
      :default (System/nanoTime)))
 
 (defn- ->long
