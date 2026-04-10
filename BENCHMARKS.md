@@ -8,7 +8,7 @@ Each benchmark: 2s warmup, 5s measurement window.
 - **JVM**: Java 25.0.2, Clojure 1.12.4
 - **ClojureScript**: 1.12.134, Node.js v24.11.1
 - **Babashka**: 1.12.212
-- **Jank**: 0.1 (Feb 2026)
+- **Jank**: 0.1 (Apr 2026)
 
 ## JVM (Clojure)
 
