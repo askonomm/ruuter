@@ -19,7 +19,7 @@ Current versions:
 - **Babashka**: v2.1.1
 - **Jank**: v2.1.1
 
-| Scenario | JVM (Clojure) ops/s | ClojureScript (Node.js) ops/s | Babashka ops/s | Jank ops/s |
+| Scenario | Clojure ops/s | ClojureScript (Node.js) ops/s | Babashka ops/s | Jank ops/s |
 |---|---:|---:|---:|---:|
 | Small (5) - literal first | 5,751,517 | 826,109 | 561,707 | 632,139 |
 | Small (5) - literal middle | 2,236,756 | 458,372 | 328,534 | 293,751 |
