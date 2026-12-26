@@ -7,7 +7,7 @@ A tiny, zero dependency, system-agnostic router for Clojure, ClojureScript, Baba
 Add Ruuter as a git dependency in your `deps.edn`:
 
 ```clojure
-{:deps {askonomm/ruuter {:git/url "https://git.nmm.ee/asko/ruuter.git"
+{:deps {askonomm/ruuter {:git/url "https://github.com/askonomm/ruuter.git"
                          :git/tag "v2.1.1"
                          :git/sha "263f868"}}}
 ```
@@ -91,7 +91,7 @@ You can also use Ruuter with [Babashka](https://github.com/babashka/babashka), b
 ```clojure
 #!/usr/bin/env bb
 
-(deps/add-deps '{:deps {askonomm/ruuter {:git/url "https://git.nmm.ee/asko/ruuter.git"
+(deps/add-deps '{:deps {askonomm/ruuter {:git/url "https://github.com/askonomm/ruuter.git"
                                          :git/tag "v2.1.1"
                                          :git/sha "263f868"}}})
 
